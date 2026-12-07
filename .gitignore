@@ -1,5 +1,7 @@
 data/
+checkpoints/
 cache/
+outputs/
 .venv/
 __pycache__/
 *.py[cod]
