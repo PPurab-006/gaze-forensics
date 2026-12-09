@@ -1,0 +1,98 @@
+[
+  {
+    "detector": "ufd",
+    "fp16": false,
+    "size": "1024x1024",
+    "mean_ms": 10216.89,
+    "min_ms": 10053.57,
+    "peak_vram_mib": 1788.4
+  },
+  {
+    "detector": "ufd",
+    "fp16": false,
+    "size": "1344x896",
+    "mean_ms": 9120.33,
+    "min_ms": 8983.8,
+    "peak_vram_mib": 1788.4
+  },
+  {
+    "detector": "npr",
+    "fp16": false,
+    "size": "1024x1024",
+    "mean_ms": 75.95,
+    "min_ms": 75.78,
+    "peak_vram_mib": 237.5
+  },
+  {
+    "detector": "npr",
+    "fp16": false,
+    "size": "1344x896",
+    "mean_ms": 86.76,
+    "min_ms": 86.61,
+    "peak_vram_mib": 273.9
+  },
+  {
+    "detector": "safe",
+    "fp16": false,
+    "size": "1024x1024",
+    "mean_ms": 76.16,
+    "min_ms": 75.98,
+    "peak_vram_mib": 225.5
+  },
+  {
+    "detector": "safe",
+    "fp16": false,
+    "size": "1344x896",
+    "mean_ms": 89.91,
+    "min_ms": 89.72,
+    "peak_vram_mib": 259.9
+  },
+  {
+    "detector": "trufor",
+    "fp16": false,
+    "size": "1024x1024",
+    "mean_ms": 1421.19,
+    "min_ms": 1386.9,
+    "peak_vram_mib": 1618.1
+  },
+  {
+    "detector": "trufor",
+    "fp16": false,
+    "size": "1344x896",
+    "mean_ms": 1701.1,
+    "min_ms": 1690.43,
+    "peak_vram_mib": 1819.4
+  },
+  {
+    "detector": "imlvit",
+    "fp16": false,
+    "size": "1024x1024",
+    "mean_ms": 937.95,
+    "min_ms": 935.1,
+    "peak_vram_mib": 2753.7
+  },
+  {
+    "detector": "imlvit",
+    "fp16": false,
+    "size": "1344x896",
+    "mean_ms": 1911.97,
+    "min_ms": 1909.52,
+    "peak_vram_mib": 2753.7
+  },
+  {
+    "detector": "ufd",
+    "fp16": true,
+    "size": "1024x1024",
+    "mean_ms": 2760.76,
+    "min_ms": 2757.9,
+    "peak_vram_mib": 1712.4
+  },
+  {
+    "detector": "ufd",
+    "fp16": true,
+    "size": "1344x896",
+    "mean_ms": 2638.35,
+    "min_ms": 2636.25,
+    "peak_vram_mib": 1712.4
+  }
+]

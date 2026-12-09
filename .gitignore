@@ -1,5 +1,6 @@
 data/
 checkpoints/
+third_party/
 cache/
 outputs/
 .venv/
